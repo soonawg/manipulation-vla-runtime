@@ -1,0 +1,34 @@
+{
+  "active_policy": "mock",
+  "backend_name": "maniskill",
+  "control_hz": 20,
+  "e_stop_active": false,
+  "episode_id": "episode-1773472797716",
+  "extra": {
+    "env_id": "PickCube-v1",
+    "event_id": 12,
+    "failure_repr": null,
+    "failure_stage": null,
+    "fallback_reason": null,
+    "mode": "factory",
+    "probe_ok": true,
+    "timeout_active": false,
+    "workspace_bounds": [
+      [
+        -0.35,
+        -0.35,
+        0.0
+      ],
+      [
+        0.35,
+        0.35,
+        0.5
+      ]
+    ]
+  },
+  "last_action_sequence_id": 12,
+  "last_inference_latency_ms": 19.194322056137025,
+  "last_rejection_reason": null,
+  "policy_hz": 5,
+  "step_index": 11
+}

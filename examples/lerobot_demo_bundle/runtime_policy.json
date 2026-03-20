@@ -1,0 +1,7 @@
+{
+  "entrypoint": "vla_runtime.adapters.lerobot_demo:load_policy",
+  "predict_method": "predict",
+  "policy_family": "lerobot-demo",
+  "gain": 0.02
+}
+

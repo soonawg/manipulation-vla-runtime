@@ -1,0 +1,37 @@
+{
+  "runtime": {
+    "control_hz": 20,
+    "policy_hz": 5,
+    "policy_timeout_ms": 250,
+    "max_steps": 24,
+    "log_dir": "artifacts/maniskill_pick_place"
+  },
+  "guardrails": {
+    "max_delta_xyz": 0.04,
+    "max_delta_rpy": 0.25,
+    "gripper_min": 0.0,
+    "gripper_max": 1.0,
+    "stale_after_ms": 250
+  },
+  "policy": {
+    "type": "mock",
+    "config": {
+      "seed": 19,
+      "action_scale": 0.01
+    }
+  },
+  "backend": {
+    "type": "maniskill",
+    "config": {
+      "env_id": "PickCube-v1",
+      "task_instruction": "pick up the cube and place it on the goal",
+      "workspace_bounds": [[-0.35, -0.35, 0.0], [0.35, 0.35, 0.5]],
+      "allow_builtin_fallback": false,
+      "env_kwargs": {
+        "obs_mode": "rgbd",
+        "control_mode": "pd_ee_delta_pose",
+        "render_mode": "rgb_array"
+      }
+    }
+  }
+}

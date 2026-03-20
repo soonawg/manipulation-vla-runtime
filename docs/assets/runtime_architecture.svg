@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Manipulation VLA Runtime Architecture</title>
+  <desc id="desc">Diagram showing policy adapters, runtime guardrails, backends, logging, and replay.</desc>
+  <rect width="960" height="520" fill="#f4f0e7"/>
+  <rect x="44" y="42" width="872" height="436" rx="28" fill="#fff9ef" stroke="#2d2a26" stroke-width="2"/>
+  <rect x="82" y="92" width="210" height="120" rx="20" fill="#d8ebff" stroke="#2f5d87" stroke-width="2"/>
+  <text x="187" y="126" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1e405d">Policy Adapter</text>
+  <text x="187" y="158" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#1e405d">LeRobot / OpenVLA / Mock</text>
+  <text x="187" y="184" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1e405d">predict(observation)</text>
+
+  <rect x="360" y="66" width="254" height="310" rx="22" fill="#fff2cc" stroke="#9b7a17" stroke-width="2"/>
+  <text x="487" y="103" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#6e5310">Runtime Session</text>
+  <rect x="387" y="124" width="200" height="48" rx="14" fill="#fffdf6" stroke="#9b7a17" stroke-width="1.5"/>
+  <text x="487" y="154" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#6e5310">Observation preprocessing</text>
+  <rect x="387" y="187" width="200" height="48" rx="14" fill="#fffdf6" stroke="#9b7a17" stroke-width="1.5"/>
+  <text x="487" y="217" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#6e5310">Async policy loop</text>
+  <rect x="387" y="250" width="200" height="48" rx="14" fill="#fffdf6" stroke="#9b7a17" stroke-width="1.5"/>
+  <text x="487" y="280" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#6e5310">Guardrails + fallback hold</text>
+  <rect x="387" y="313" width="200" height="48" rx="14" fill="#fffdf6" stroke="#9b7a17" stroke-width="1.5"/>
+  <text x="487" y="343" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#6e5310">Structured status</text>
+
+  <rect x="680" y="92" width="198" height="120" rx="20" fill="#dff4e3" stroke="#37734e" stroke-width="2"/>
+  <text x="779" y="126" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#29573b">Robot Backend</text>
+  <text x="779" y="158" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#29573b">ManiSkill / ROS2 / Dummy</text>
+  <text x="779" y="184" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#29573b">apply_action(action)</text>
+
+  <rect x="132" y="302" width="196" height="120" rx="20" fill="#f8dfe6" stroke="#8d3c5b" stroke-width="2"/>
+  <text x="230" y="336" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#6e2d46">Logs + Replay</text>
+  <text x="230" y="368" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#6e2d46">events.jsonl</text>
+  <text x="230" y="394" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#6e2d46">replay.jsonl + frames</text>
+
+  <rect x="640" y="302" width="240" height="120" rx="20" fill="#efe1ff" stroke="#69439b" stroke-width="2"/>
+  <text x="760" y="336" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#4f3078">External Interfaces</text>
+  <text x="760" y="368" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4f3078">Python SDK</text>
+  <text x="760" y="394" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#4f3078">ROS2 topics + services</text>
+
+  <line x1="292" y1="152" x2="360" y2="152" stroke="#2d2a26" stroke-width="3"/>
+  <polygon points="360,152 347,145 347,159" fill="#2d2a26"/>
+  <line x1="614" y1="152" x2="680" y2="152" stroke="#2d2a26" stroke-width="3"/>
+  <polygon points="680,152 667,145 667,159" fill="#2d2a26"/>
+  <line x1="487" y1="376" x2="487" y2="444" stroke="#2d2a26" stroke-width="3"/>
+  <polygon points="487,444 480,431 494,431" fill="#2d2a26"/>
+  <line x1="360" y1="352" x2="328" y2="352" stroke="#2d2a26" stroke-width="3"/>
+  <polygon points="328,352 341,345 341,359" fill="#2d2a26"/>
+  <line x1="614" y1="352" x2="640" y2="352" stroke="#2d2a26" stroke-width="3"/>
+  <polygon points="640,352 627,345 627,359" fill="#2d2a26"/>
+
+  <text x="480" y="468" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#2d2a26">
+    Canonical action space: delta_xyz + delta_rpy + gripper
+  </text>
+</svg>
+

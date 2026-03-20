@@ -1,0 +1,31 @@
+{
+  "runtime": {
+    "control_hz": 20,
+    "policy_hz": 5,
+    "policy_timeout_ms": 250,
+    "max_steps": 20,
+    "log_dir": "artifacts/mock_dummy"
+  },
+  "guardrails": {
+    "max_delta_xyz": 0.05,
+    "max_delta_rpy": 0.3,
+    "gripper_min": 0.0,
+    "gripper_max": 1.0,
+    "stale_after_ms": 250
+  },
+  "policy": {
+    "type": "mock",
+    "config": {
+      "seed": 7,
+      "action_scale": 0.01
+    }
+  },
+  "backend": {
+    "type": "dummy",
+    "config": {
+      "instruction": "pick up the cube and place it on the goal",
+      "task_id": "dummy-pick-place"
+    }
+  }
+}
+

@@ -1,0 +1,32 @@
+{
+  "runtime": {
+    "control_hz": 20,
+    "policy_hz": 5,
+    "policy_timeout_ms": 250,
+    "max_steps": 16,
+    "log_dir": "artifacts/openvla_smoke"
+  },
+  "guardrails": {
+    "max_delta_xyz": 0.05,
+    "max_delta_rpy": 0.3,
+    "gripper_min": 0.0,
+    "gripper_max": 1.0,
+    "stale_after_ms": 250
+  },
+  "policy": {
+    "type": "openvla",
+    "config": {
+      "smoke_mode": true,
+      "device": "auto",
+      "action_scale": 0.015
+    }
+  },
+  "backend": {
+    "type": "dummy",
+    "config": {
+      "instruction": "pick the object and place it at the goal marker",
+      "task_id": "dummy-pick-place"
+    }
+  }
+}
+
